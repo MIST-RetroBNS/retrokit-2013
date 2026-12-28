@@ -1,11 +1,70 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RetroKit 3.0 更新说明与官方镜像下载"><title>RetroKit · 更新说明</title><style>
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(950px 520px at 85% -10%,#173e4c 0,transparent 62%),linear-gradient(145deg,#07101a,#0c1928);color:#eef6ff;font:16px/1.75 "Microsoft YaHei UI","Segoe UI",sans-serif;padding:28px}main{width:min(900px,100%);margin:0 auto}header{display:flex;align-items:center;gap:18px;margin:20px 0 28px}.logo{width:66px;height:66px;border-radius:19px;display:grid;place-items:center;background:linear-gradient(145deg,#66ead7,#1b8895);color:#041619;font:900 29px Segoe UI;box-shadow:0 0 34px #47dcca44}h1{margin:0;font-size:30px;letter-spacing:.03em}header p{margin:2px 0 0;color:#8fa8bd;font-size:14px}.card{border:1px solid #2a4358;background:#112033e8;border-radius:22px;padding:28px;margin:16px 0;box-shadow:0 18px 55px #0006}.hero{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.version{font-size:13px;color:#5ce2cc;border:1px solid #2a6c68;background:#11393b;padding:4px 12px;border-radius:999px;margin-right:8px}h2{margin:0;font-size:22px}.sub{color:#9eb4c8;margin:5px 0 0;font-size:14px}.btn{display:inline-block;margin-top:18px;padding:12px 24px;border-radius:12px;background:linear-gradient(135deg,#36c6b3,#1b9296);color:#031619;text-decoration:none;font-weight:800;letter-spacing:.03em}.btn:hover{filter:brightness(1.1)}.meta{color:#8fa8bd;font-size:13px;margin-top:12px}.hash{margin-top:14px;padding:11px 14px;border:1px solid #294358;border-radius:10px;background:#08141f;color:#aaf3e6;font:12px/1.7 Consolas,monospace;word-break:break-all}.section-title{font-size:14px;color:#f0c273;letter-spacing:.1em;margin:0 0 13px}h3{margin:18px 0 8px;font-size:17px;color:#eff6fd}h3:first-of-type{margin-top:0}ul,ol{margin:0;padding-left:23px;color:#bdcedd}li{margin:7px 0}.notes li::marker{color:#5ce2cc}.tag{display:inline-block;color:#5ce2cc;background:#102f37;border-radius:6px;padding:1px 8px;font-size:12px;margin-right:7px}.steps{counter-reset:s}.steps li{padding-left:5px;margin:11px 0}.notice{padding:14px 17px;border-left:3px solid #f0c273;background:#172637;color:#bed0df;border-radius:0 12px 12px 0;font-size:14px}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px}.links a{color:#7edfd3;text-decoration:none}.links a:hover{text-decoration:underline}.langs{display:flex;gap:15px;flex-wrap:wrap;font-size:13px}.langs a{color:#8fa8bd;text-decoration:none}.langs a.on{color:#5ce2cc}footer{text-align:center;color:#6e879c;font-size:12px;margin:24px 0 10px}@media(max-width:600px){body{padding:18px}.card{padding:22px 19px}h1{font-size:25px}}
-</style></head><body><main>
-<header><div class="logo">R</div><div><h1>RetroKit 更新说明</h1><p>官方镜像 · Windows x64 · .NET Framework 4.8</p></div></header>
-<section class="card"><div class="hero"><div><span class="version">当前版本 3.0.0</span><span class="version">正式发布</span><h2>RetroKit 3.0</h2><p class="sub">下载完整包，解压到独立文件夹后运行。已有配置与历史记录保留。</p><a class="btn" href="packages/3.0.0/RetroKit-3.0.0.zip">下载 RetroKit 3.0</a></div></div><div class="meta">发布包只包含 RetroKit.exe 与 RetroKit.exe.config · 约 2.08 MB</div><div class="hash">包 SHA-256：1bee69ec50dc9838cdab6990ebe645e78f8a3055ca3fe622e9cdb57789420ae7</div></section>
-<section class="card"><h2 class="section-title">更新内容</h2><ul class="notes"><li><span class="tag">版本</span>整合为 RetroKit 3.0 正式版，统一程序标题、文件版本与发布流程。</li><li><span class="tag">更新</span>新增客户端“检查更新”入口；启动前联网核对签名清单，发现新版时先完成更新。</li><li><span class="tag">安全</span>更新清单与启动验证记录使用离线发布密钥签名并校验版本序列；发布包校验大小与完整摘要。</li><li><span class="tag">界面</span>新增 Ctrl+H 快捷键与尺寸界面，浮窗三档调整为 100% / 75% / 50%，字体适配本机显示环境。</li><li><span class="tag">稳定</span>修复已知问题并改进各职业技能执行、控制状态恢复和异常场景下的稳定性。</li></ul></section>
-<section class="card"><h2 class="section-title">升级方法</h2><ol class="steps"><li>退出正在运行的 RetroKit。</li><li>下载3.0完整包并解压。把 <code>RetroKit.exe</code> 和 <code>RetroKit.exe.config</code> 放到原目录，替换旧文件；保留同目录的 <code>RetroKit.xml</code> 与历史记录。</li><li>重新运行 RetroKit.exe。首次启动请按程序窗口提示完成当前版本检查与验证。</li><li>之后需要更新时，可使用主界面底部“检查更新”，也可以在下次启动时按提示更新。</li></ol><div class="notice">旧版2.x与3.0的更新清单格式不同。若旧版内更新无法识别新版，请直接下载上面的3.0完整包手动替换一次。更新失败时程序会保留原文件。</div></section>
-<section class="card"><div class="links"><a href="packages/3.0.0/RetroKit-3.0.0.zip">GitHub 镜像下载</a></div></section>
-<footer><div class="langs"><a class="on" href="index.html">简体中文</a><a href="zh-CN.html">简体中文</a><a href="zh-TW.html">繁體中文</a><a href="en.html">English</a><a href="ko.html">한국어</a></div><p>RetroKit · 非官方工具 · 仅保留下载与更新说明</p></footer>
-</main></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetroKit · 下载与更新</title>
+  <meta name="description" content="RetroKit 3.0.0 · 剑灵 · 2013 韩服 · 升级到 3.0，保留你的键位、设置和首领记录。">
+  <meta name="theme-color" content="#fffdf8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="zh-CN.html">
+  <link rel="alternate" hreflang="zh-TW" href="zh-TW.html">
+  <link rel="alternate" hreflang="ko" href="ko.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="stylesheet" href="garden.css">
+  <script defer src="garden.js"></script>
+</head>
+<body id="top">
+<header>
+ <nav class="wrap">
+  <a class="brand" href="#top"><img src="favicon.svg" alt="" width="43" height="43">RetroKit</a>
+  <div class="links"><a href="#download">下载</a><a href="#notes">更新记录</a><a href="#install">升级指南</a></div>
+  <details class="language">
+    <summary aria-label="切换语言 · 简体中文"><svg aria-hidden="true" class="i i-globe" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg> <span>简体中文</span> <svg aria-hidden="true" class="i i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div><a lang="zh-CN" href="zh-CN.html" hreflang="zh-CN" aria-current="page">简体中文<svg aria-hidden="true" class="i i-check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a><a lang="zh-TW" href="zh-TW.html" hreflang="zh-TW">繁體中文</a><a lang="ko" href="ko.html" hreflang="ko">한국어</a><a lang="en" href="en.html" hreflang="en">English</a></div>
+  </details>
+ </nav>
+</header>
+<main>
+ <div class="hero wrap" id="download">
+  <div class="intro">
+   <p class="edition"><svg aria-hidden="true" class="i i-sparkle" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 3ZM19 2v6m-3-3h6"/></svg>剑灵 · 2013 韩服</p>
+   <h1>Retro<span>Kit</span><svg aria-hidden="true" class="i i-paw" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g stroke="none" fill="currentColor"><ellipse cx="8.2" cy="5.3" rx="2.4" ry="3.35"/><ellipse cx="15.8" cy="5.3" rx="2.4" ry="3.35"/><ellipse cx="3.2" cy="10" rx="2.35" ry="3" transform="rotate(-28 3 10)"/><ellipse cx="20.8" cy="10" rx="2.35" ry="3" transform="rotate(28 21 10)"/><path d="M5 16Q12 4 19 16C22 21 18 23 14 21Q12 20 10 21C6 23 2 21 5 16Z"/></g></svg></h1>
+   <p class="desc">升级到 3.0，保留你的键位、设置和首领记录。</p>
+   <div class="meta"><strong>v3.0.0</strong><span><svg aria-hidden="true" class="i i-window" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm10 0h10v8H12zM2 12h9v9H2zm10 0h10v9H12z"/></svg> Windows x64</span><span>ZIP · 2.08 MB</span></div>
+   <div class="actions"><a class="primary" href="packages/3.0.0/RetroKit-3.0.0.zip" download><svg aria-hidden="true" class="i i-download" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> 下载完整包</a><a class="secondary" href="#install"><svg aria-hidden="true" class="i i-book" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-2v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></svg> 升级指南</a></div>
+   <details class="checksum">
+    <summary><svg aria-hidden="true" class="i i-shield" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q8 5 4 5v7q0 6 8 10 8-4 8-10V5q-4 0-8-3Z"/><path d="m8 12 3 3 5-6"/></svg> 校验下载文件 <span>SHA-256</span> <svg aria-hidden="true" class="i i-down" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="checksum-field"><code id="digest" dir="ltr">1bee69ec50dc9838cdab6990ebe645e78f8a3055ca3fe622e9cdb57789420ae7</code><button type="button" hidden data-done="已复制" data-manual="请选择并复制校验值"><svg aria-hidden="true" class="i i-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg><span>复制</span></button></div>
+    <small aria-live="polite"></small>
+   </details>
+  </div>
+  <div class="art"><img src="keyboard-cat.svg" alt="" width="600" height="446" fetchpriority="high"></div>
+ </div>
+ <div class="wrap sections">
+  <section id="notes">
+   <div class="section-title"><span><svg aria-hidden="true" class="i i-notes" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 1.4 6M3 5v6h6m3-4v5l3 2"/></svg></span><h2>更新记录</h2></div>
+   <div class="release"><strong>v3.0.0</strong><span>正式版</span><time datetime="2026-12-28">2026 年 12 月 28 日</time></div>
+   <ul><li><b>版本</b><span>RetroKit 3.0 正式发布，窗口标题、文件版本与发布包使用统一的版本号。</span></li>
+    <li><b>更新</b><span>启动时自动检查新版，也可以在主界面底部点击「检查更新」。</span></li>
+    <li><b>校验</b><span>启动时验证签名和版本序列，下载后核对文件大小与 SHA-256。</span></li>
+    <li><b>界面</b><span>按 <kbd>Ctrl</kbd> + <kbd>H</kbd> 打开快捷键与尺寸设置。浮窗可选 100%、75% 或 50%，字体跟随系统显示设置。</span></li>
+    <li><b>稳定性</b><span>优化技能衔接，改善解除控制后操作无法恢复的问题。</span></li></ul>
+  </section>
+  <section id="install">
+   <div class="section-title"><span><svg aria-hidden="true" class="i i-book" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-2v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></svg></span><h2>升级指南</h2></div>
+   <ol><li><h3>关闭旧版，解压完整包</h3><p>请先退出 RetroKit。第一次使用时，把完整包解压到一个独立文件夹。</p></li>
+    <li><h3>替换两个文件</h3><p>升级时把 <code>RetroKit.exe</code> 和 <code>RetroKit.exe.config</code> 放进原目录，替换同名文件。保留 <code>RetroKit.xml</code> 和历史记录。</p></li>
+    <li><h3>运行 RetroKit</h3><p>打开 <code>RetroKit.exe</code>，按提示联网完成版本检查。后续可在程序内更新。</p></li></ol>
+   <aside><svg aria-hidden="true" class="i i-bulb" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17c0-4-3-4-3-8a7 7 0 1 1 14 0c0 4-3 4-3 8ZM10 21h4"/></svg><div><b>从 2.x 升级</b><p>旧版若识别不到新版，请手动替换一次。更新失败时程序会保留原文件。</p></div></aside>
+  </section>
+ </div>
+</main>
+<footer class="wrap">
+ <div><svg aria-hidden="true" class="i i-paw" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g stroke="none" fill="currentColor"><ellipse cx="8.2" cy="5.3" rx="2.4" ry="3.35"/><ellipse cx="15.8" cy="5.3" rx="2.4" ry="3.35"/><ellipse cx="3.2" cy="10" rx="2.35" ry="3" transform="rotate(-28 3 10)"/><ellipse cx="20.8" cy="10" rx="2.35" ry="3" transform="rotate(28 21 10)"/><path d="M5 16Q12 4 19 16C22 21 18 23 14 21Q12 20 10 21C6 23 2 21 5 16Z"/></g></svg> <strong>RetroKit</strong> <span>· 非官方工具</span></div>
+ <p>运行环境 <span>Windows x64 · .NET Framework 4.8</span></p>
+ <a href="#top">回到顶部 <svg aria-hidden="true" class="i i-top" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+</footer>
+</body>
+</html>
