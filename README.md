@@ -1,11 +1,12 @@
-# [RetroKit 2.9.6](https://mist-retrobns.github.io/retrokit-2013/)
+# RetroKit 3.0 更新说明
 
-[简体中文](https://mist-retrobns.github.io/retrokit-2013/zh-CN.html) · [繁體中文](https://mist-retrobns.github.io/retrokit-2013/zh-TW.html) · [한국어](https://mist-retrobns.github.io/retrokit-2013/ko.html) · [English](https://mist-retrobns.github.io/retrokit-2013/en.html)
+官方镜像：https://mist-retrobns.github.io/retrokit-2013/
 
-Windows x64 · .NET Framework 4.8 · Blade & Soul 2013 (KR)
+此仓库仅提供 RetroKit 3.0 的版本、下载和更新说明。
 
-首次安装请下载完整包。已有旧版请关闭主程序和诊断工具，将升级包中的四个文件解压到原文件夹，保留设置与首领历史。
+- 当前版本：3.0.0
+- 下载：packages/3.0.0/RetroKit-3.0.0.zip
+- 更新：下载完整包后替换 RetroKit.exe 与 RetroKit.exe.config，保留配置和首领历史。
+- 之后可在程序主界面底部点击“检查更新”，或启动时按提示更新。
 
-For an existing installation, close RetroKit and its diagnostic tool, then extract the update ZIP into the original folder to keep settings and boss history.
-
-Unofficial community tool. The desktop interface is in Simplified Chinese. Use only on servers that allow it.
+本页只说明下载与更新，不展示宏界面或客户端内部功能。
