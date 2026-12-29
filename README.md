@@ -4,8 +4,8 @@
 
 此仓库仅提供 RetroKit 3.0 的版本、下载和更新说明。
 
-- 当前版本：3.0.0
-- 下载：packages/3.0.0/RetroKit-3.0.0.zip
+- 当前版本：3.0.5
+- 下载：packages/3.0.5/RetroKit-3.0.5.zip
 - 更新：下载完整包后替换 RetroKit.exe 与 RetroKit.exe.config，保留配置和首领历史。
 - 之后可在程序主界面底部点击“检查更新”，或启动时按提示更新。
 
